@@ -27,7 +27,7 @@ def sensitivity_prune_model(model, X_sample, y_sample, pruning_percentage=0.2):
     weights = pruned_model.get_weights()
     new_weights = []
     
-    # We need to map gradients back to weights. Gradient indices match model.trainable_variables
+    # We need to map gradients back to weights. Gradient indices match with model.trainable_variables
     grad_idx = 0
     for i in range(len(weights)):
         # Check if this weight set corresponds to a kernel (usually has rank 2)
